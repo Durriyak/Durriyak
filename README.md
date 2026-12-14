@@ -1,4 +1,4 @@
-# Hi, I'm Durriya 👋
+# Hello world!
 
 I'm building **Ripplehood**, my first app.
 
